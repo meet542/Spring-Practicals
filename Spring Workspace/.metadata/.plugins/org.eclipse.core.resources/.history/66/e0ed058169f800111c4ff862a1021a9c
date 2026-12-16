@@ -1,0 +1,13 @@
+package com.rays.test;
+
+import org.springframework.beans.factory.BeanFactory;
+
+public class TestPerson {
+	
+	public static void main(String[] args) {
+		
+		BeanFactory factory = new
+		
+	}
+
+}
